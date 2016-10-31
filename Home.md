@@ -8,9 +8,9 @@
 ### 2) Run make
 `$ make`
 ### 3) Select target system
-_- When the menu appear, select "Target System" as (TI OMAP3/4/AM33xx),_
-_- Then select <Exit> and <Yes>._
-_- Building will take time._
+> - When the menu appear, select "Target System" as (TI OMAP3/4/AM33xx),
+> - Then select <Exit> and <Yes>.
+> - Building will take time.
 ***
 ## 3. Images
 ### 1) Change directory
