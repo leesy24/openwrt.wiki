@@ -1,9 +1,9 @@
 ## 1. Obtain
 ### 1) Clone OpenWRT git repository
 `$ git clone https://github.com/leesy24/openwrt.git -b v15.05-bbb openwrt-v15.05-bbb`
-
+***
 ## 2. Build
-   ### 1) Change directory
+### 1) Change directory
 `$ cd openwrt-v15.05-bbb`
 ### 2) Run make
 `$ make`
@@ -11,7 +11,7 @@
 _- When the menu appear, select "Target System" as (TI OMAP3/4/AM33xx),_
 _- Then select <Exit> and <Yes>._
 _- Building will take time._
-
+***
 ## 3. Images
 ### 1) Change directory
 `$ cd bin/omap/`
@@ -33,5 +33,6 @@ _- Building will take time._
 `drwxr-xr-x 2 leesy24 leesy24 4096 Oct 29 17:16 uboot-omap-omap4_panda`
 ### 3) Write the image to micro-SD card (openwrt-omap-combined-vfat-ext4.img)
 _- Refer to "[BeagleBone Black] Update eMMC to latest image" document._
-
+***
 ## 4. End
+***
