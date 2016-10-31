@@ -1,5 +1,5 @@
 ## 1. Obtain
-###    1) Clone OpenWRT git repository
+### 1) Clone OpenWRT git repository
 `$ git clone https://github.com/leesy24/openwrt.git -b v15.05-bbb openwrt-v15.05-bbb`
 
 ## 2. Build
