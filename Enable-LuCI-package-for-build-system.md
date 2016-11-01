@@ -13,9 +13,9 @@
       - Choose firewall: new uci firewall
       - Administration
          - LuCI Components
-            - luci-admin-full: Y
-            - luci-app-ddns: Y
-            - luci-app-firewall: Y
-            - luci-app-ntpc: Y
-            - luci-app-qos: Y
+            - luci-admin-full: <*>
+            - luci-app-ddns: <*>
+            - luci-app-firewall: <*>
+            - luci-app-ntpc: <*>
+            - luci-app-qos: <*>
 4. Run `make world`
