@@ -21,7 +21,7 @@ $ make
 
 ### 3) Select target system
 * When the menu appear, select "Target System" as (TI OMAP3/4/AM33xx),
-* Then select <Exit> and <Yes>.
+* Then select [Exit] and [Yes].
 * Building will take time.
 
 ***
