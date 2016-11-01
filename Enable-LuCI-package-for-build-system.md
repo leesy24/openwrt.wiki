@@ -18,4 +18,4 @@
             - luci-app-firewall: <*>
             - luci-app-ntpc: <*>
             - luci-app-qos: <*>
-4. Run `make world`
+4. Run `make`
