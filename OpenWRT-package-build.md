@@ -8,12 +8,6 @@ $ ln -s ../feeds/base/package/utils package/utils
 ```
 
 ```
-$ ./scripts/feeds update -a
-$ ./scripts/feeds install -a
-$ make menuconfig
-```
-
-```
 $ vi feeds.conf.default
 ```
 
@@ -23,6 +17,12 @@ src-git packages https://github.com/openwrt/packages.git;for-15.05
 
 src-git packages https://github.com/openwrt/packages.git
 
+
+```
+$ ./scripts/feeds update -a
+$ ./scripts/feeds install -a
+$ make menuconfig
+```
 
 ```
 $ make package/feeds/packages/ser2net/download
