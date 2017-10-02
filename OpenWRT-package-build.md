@@ -24,8 +24,6 @@ $ ./scripts/feeds install -a
 ```
 
 ```
-$ make package/feeds/packages/ser2net/download
-$ make package/feeds/packages/ser2net/prepare
 $ make package/feeds/packages/ser2net/compile V=99
 $ ls bin/x86/packages/packages/ser2net_*
 bin/x86/packages/packages/ser2net_3.2-1_x86.ipk
