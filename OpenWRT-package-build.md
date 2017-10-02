@@ -20,7 +20,12 @@ src-git packages https://github.com/openwrt/packages.git
 ```
 $ ./scripts/feeds update -a
 $ ./scripts/feeds install -a
-$ make package/utils/busybox/compile
+$ make menuconfig
+```
+
+```
+$ make package/feeds/packages/ser2net/download
+$ make package/feeds/packages/ser2net/prepare
 $ make package/feeds/packages/ser2net/compile V=99
 $ ls bin/x86/packages/packages/ser2net_*
 bin/x86/packages/packages/ser2net_3.2-1_x86.ipk
