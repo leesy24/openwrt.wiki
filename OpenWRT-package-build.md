@@ -10,7 +10,9 @@ cd OpenWrt-SDK-15.05.1-x86-generic_gcc-4.8-linaro_uClibc-0.9.33.2.Linux-x86_64/
 vi feeds.conf.default
 ```
 src-git packages https://github.com/openwrt/packages.git;for-15.05
+
 ->
+
 src-git packages https://github.com/openwrt/packages.git
 
 
