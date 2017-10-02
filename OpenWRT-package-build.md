@@ -21,7 +21,6 @@ src-git packages https://github.com/openwrt/packages.git
 ```
 $ ./scripts/feeds update -a
 $ ./scripts/feeds install -a
-$ make menuconfig
 ```
 
 ```
