@@ -1,7 +1,8 @@
 Ref.:
 - https://wiki.openwrt.org/doc/howto/obtain.firmware.sdk
 - https://wiki.openwrt.org/doc/devel/feeds
-- 
+- https://dev.openwrt.org/ticket/13949
+- https://dev.openwrt.org/ticket/18552
 
 * Install related packages
 ```
@@ -20,13 +21,10 @@ $ ln -s ../feeds/base/package/utils package/utils
 * Modify feed configuration for latest ser2net package
 ```
 $ vi feeds.conf.default
-```
-
 src-git packages https://github.com/openwrt/packages.git;for-15.05
-
 ->
-
 src-git packages https://github.com/openwrt/packages.git
+```
 
 
 ```
