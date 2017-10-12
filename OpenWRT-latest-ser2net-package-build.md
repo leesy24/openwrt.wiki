@@ -18,7 +18,7 @@ $ cd OpenWrt-SDK-15.05.1-x86-generic_gcc-4.8-linaro_uClibc-0.9.33.2.Linux-x86_64
 $ ln -s ../feeds/base/package/utils package/utils
 ```
 
-## 3. Modify feed configuration for latest ser2net package
+## 3. Modify feeds configuration for latest ser2net package
 ```
 $ vi feeds.conf.default
 src-git packages https://github.com/openwrt/packages.git;for-15.05
@@ -26,14 +26,17 @@ src-git packages https://github.com/openwrt/packages.git;for-15.05
 src-git packages https://github.com/openwrt/packages.git
 ```
 
-
+## 4. Prepare feeds
 ```
 $ ./scripts/feeds update -a
 $ ./scripts/feeds install -a
 ```
 
+## 5. Build ser2net package
 ```
 $ make package/feeds/packages/ser2net/compile V=99
 $ ls bin/x86/packages/packages/ser2net_*
 bin/x86/packages/packages/ser2net_3.2-1_x86.ipk
 ```
+
+## [End]
